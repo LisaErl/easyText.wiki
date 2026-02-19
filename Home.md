@@ -16,12 +16,12 @@ Hierfür wird die Fontverwaltung des Frameworks benutzt, auf dem FreeCAD aufbaut
 ### Features zur Texterstellung
 
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etStringIcon.svg"> easyTextString
-easyTextString ist eine einfache Umsetzung der von QPainterPath gelieferten Linien in Wires. Dies ist die schnellere Methode und es können als Formatierung auch ein durchgestrichener Text und Unterstreichung bzw. Überstreichung benutzt werden. Die einzelnen Elemente des PainterPath werden als Compound zusammengefasst dargestellt. 
-Die Auswahl von Text und Fonts können im Taskpanel erfolgen oder im Font-Dialog, siehe separater Punkt.
+easyTextString ist die richtige Auswahl zu Erstellung eines einfachen TextStrings, bei dem keine buchstabenbezogene weitere Verarbeitung stattfindet.
 
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etGlyphIcon.svg"> easyTextGlyph
-- der Text wird wieder als Compound dargestellt. Allerdings besteht das Compound aus Subshapes, die jeweils einem Buchstaben entsprechen und wieder aus einem oder auch mehreren Wires bestehen. Hierdurch können auch weitergehende Features auf Basis der einzelnen Buchstaben erstellt werden, beispielsweise easyTextAlongPath.
-Die Auswahl von Text und Fonts können im Taskpanel erfolgen oder im Font-Dialog, siehe separater Punkt.
+easyTextGlyph muss benutzt werden, wenn nach der Erstellung des Shapes eine buchstabenbezogene Verarbeitung stattfinden soll, beispielsweise durch Features von easyText zur Textdarstellung
+
+Bei beiden Varianten können Text und Schriftart im Task-Panel festgelegt werden oder im Font-Dialog. Im Font-Dialog kann die Schrift formatiert werden und der Text kann um Unicode-Zeichen ergänzt werden. Da die Bedienung von Task-Panel und Font-Dialog bei beiden Varianten weitgehend gleich ist, gibt es eine gemeinsame Beschreibung von Task-Panel und Font-Dialog. 
 
 ### Features zur Textdarstellung
 
