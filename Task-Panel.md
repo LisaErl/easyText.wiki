@@ -18,13 +18,19 @@ Als Schriftarten werden die installierten Schriftarten des Systems angezeigt.
 
 Das Task Panel kann für die Änderung existierender Objekte easyTextString oder easyTextGlyph per Doppelklick aufgerufen werden.
 
-<img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanel.png">
- 
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanel.png">  
+<br/>
+<br/>
+<br/>
 Für Formatierungen der Schrift und/oder das Einfügen von Unicode-Symbolen in den Text wird der easyText-Formatierungsdialog über den Button ... neben dem Auswahlfeld für die Schriftart aufgerufen.
-
+<br/>
+<br/>
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanelAufrufFormat.png">
-
+<br/>
+<br/>
+<br/>
 Tipp:
 Die ComboBox zur Auswahl der Schriftart reagiert auch auf Tastatureingaben und ergänzt automatisch die eingegebenen Buchstaben jeweils zur nächsten ihr bekannten Schriftart. Wenn man den Text eingegeben hat und mit einem Tab auf der Tastatur zum Auswahlfeld für die Schriftart weiterspringt kann man mit Eingabe der ersten Buchstaben des Namens der Schriftart sehr schnell die gewünschte Auswahl treffen.
-
+<br/>
+<br/>
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanel.gif">
