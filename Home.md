@@ -28,7 +28,7 @@ easyTextString ist die richtige Auswahl zu Erstellung eines einfachen TextString
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etGlyphIcon.svg"> easyTextGlyph
 easyTextGlyph muss benutzt werden, wenn nach der Erstellung des Shapes eine buchstabenbezogene Verarbeitung stattfinden soll, beispielsweise durch Features von easyText zur Textdarstellung
 
-Bei beiden Varianten können Text und Schriftart im Task-Panel festgelegt werden oder im Font-Dialog. Im Font-Dialog kann die Schrift formatiert werden und der Text kann um Unicode-Zeichen ergänzt werden. Da die Bedienung von Task-Panel und Font-Dialog bei beiden Varianten weitgehend gleich ist, gibt es eine gemeinsame Beschreibung von Task-Panel und Font-Dialog. 
+Bei beiden Varianten können Text und Schriftart im [Task Panel](https://github.com/LisaErl/easyText/wiki/Task-Panel#easytext---task-panel-1) festgelegt werden oder im Font-Dialog. Im Font-Dialog kann die Schrift formatiert werden und der Text kann um Unicode-Zeichen ergänzt werden. Da die Bedienung von Task-Panel und Font-Dialog bei beiden Varianten weitgehend gleich ist, gibt es eine gemeinsame Beschreibung von Task-Panel und Font-Dialog. 
 
 ### Features zur Textdarstellung
 
