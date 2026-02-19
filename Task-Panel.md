@@ -17,3 +17,4 @@ Ist Extrusion als Art des Shapes ausgewählt, kann hier auch die Höhe der Extru
 Als Schriftarten werden die installierten Schriftarten des Systems angezeigt.
 
 Das Task Panel kann für die Änderung existierender Objekte easyTextString oder easyTextGlyph per Doppelklick aufgerufen werden.
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve.png">
