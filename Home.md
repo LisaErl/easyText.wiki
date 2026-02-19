@@ -1,4 +1,11 @@
-# easyText
+<a name="english"></a>
+# easyText - Documentation for users
+German version [below](#german)
+
+<a name="German"></a>
+# easyText - Dokumentation für Anwender
+English version [above](#english)
+
 ## Einleitung
 easyText ist eine Python-Workbench für FreeCAD, die eine einfachere Möglichkeit der Texterstellung bietet.
 
