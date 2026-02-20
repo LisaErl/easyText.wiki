@@ -84,6 +84,6 @@ Aus dem Format-Dialog wird durch Betätigung des Buttons "Glyph-Table" der Dialo
 Das Task-Panel
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanelmitUnicode.png">
 
-Das easyTextString-Objekt als Extrusion mit 1mm Höhe
+Ein easyTextGlyph -Objekt als Extrusion mit 1mm Höhe
 
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextStringUnicodeExtrusion.png">
