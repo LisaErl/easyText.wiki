@@ -9,6 +9,10 @@ English version [above](#english)
 # Beschreibung
 
 Buchstaben eines Textes laufen an einem Wire entlang, in etwa so wie bei der Text-Along-Pfad Funktion von Inkscape.
+<br/>
+<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath.png">  
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath_Detail.png">  
 
 ## Voraussetzungen
 
