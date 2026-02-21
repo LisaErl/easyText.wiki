@@ -33,9 +33,7 @@ Bei beiden Varianten können Text und Schriftart im [Task Panel](https://github.
 ### Features zur Textdarstellung
 
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etTextOnPathIcon.svg"> easyTextAlongPath
-- besteht aus zwei Elementen: die Buchstaben eines easyTextGlyph laufen an einem FreeCAD-Wire entlang, in etwa so wie die Text-Along-Pfad Funktion von Inkscape.
-Sind ein Wire und ein easyTextGlyph beim Aufruf der Funktion ausgewählt, werden diese übernommen, ansonsten können sie im TaskPanel ausgewählt werden.
-Bei offenen Wires wird der Text immer in der Mitte des Wires zentriert, bei geschlossenen Wires kann der höchste bzw. niedrigste Punkt (jeweils Y-Richtung)
+[easyTextAlongPath](https://github.com/LisaErl/easyText/wiki/easyTextAlongPath#easytextalongpath---dokumentation-für-anwender) besteht aus zwei Elementen: die Buchstaben eines easyTextGlyph laufen an einem FreeCAD-Wire entlang, in etwa so wie die Text-Along-Pfad Funktion von Inkscape. 
 
 ### Features für Text-Objekte
 
