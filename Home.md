@@ -1,6 +1,6 @@
 <a name="english"></a>
 # easyText - Documentation for users
-German version [below](#german)
+Deutsche Version [below](#german)
 
 <a name="German"></a>
 # easyText - Dokumentation für Anwender
@@ -22,13 +22,13 @@ Hierfür wird die Fontverwaltung des Frameworks benutzt, auf dem FreeCAD aufbaut
 
 ### Features zur Texterstellung
 
-#### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etStringIcon.svg"> easyTextString
+#### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etStringIcon.svg">  - easyTextString
 easyTextString ist die richtige Auswahl zu Erstellung eines einfachen TextStrings, bei dem keine buchstabenbezogene weitere Verarbeitung stattfindet.
 
-#### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etGlyphIcon.svg"> easyTextGlyph
+#### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etGlyphIcon.svg">  - easyTextGlyph
 easyTextGlyph muss benutzt werden, wenn nach der Erstellung des Shapes eine buchstabenbezogene Verarbeitung stattfinden soll, beispielsweise durch Features von easyText zur Textdarstellung
 
-Bei beiden Varianten können Text und Schriftart im [Task Panel](https://github.com/LisaErl/easyText/wiki/Task-Panel#easytext---task-panel-1) festgelegt werden oder im Font-Dialog. Im Font-Dialog kann die Schrift formatiert werden und der Text kann um Unicode-Zeichen ergänzt werden. Da die Bedienung von Task-Panel und Font-Dialog bei beiden Varianten weitgehend gleich ist, gibt es eine gemeinsame Beschreibung von Task-Panel und Font-Dialog. 
+Bei beiden Varianten können Text und Schriftart im [Task Panel](https://github.com/LisaErl/easyText/wiki/Task-Panel#easytext---task-panel-1) festgelegt werden oder im [Font-Dialog](https://github.com/LisaErl/easyText/wiki/2-Formatting). Im Font-Dialog kann die Schrift formatiert werden und der Text kann um Unicode-Zeichen ergänzt werden. Da die Bedienung von Task-Panel und Font-Dialog bei beiden Varianten weitgehend gleich ist, gibt es jeweils eine gemeinsame Beschreibung von [Task Panel](https://github.com/LisaErl/easyText/wiki/Task-Panel#easytext---task-panel-1) und [Font-Dialog](https://github.com/LisaErl/easyText/wiki/2-Formatting). 
 
 ### Features zur Textdarstellung
 
@@ -40,7 +40,7 @@ Bei offenen Wires wird der Text immer in der Mitte des Wires zentriert, bei gesc
 ### Features für Text-Objekte
 
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etTextRevolveIcon.svg"> easyTextRevolve
-- erstellt ein Revolve aus einem easyTextGlyph. Mit der Option "makeBase" kann eine Basisplatte erzeugt werden und damit ein Namensschild erzeugt werden
+- erstellt ein Revolve aus einem easyTextGlyph. Mit der Option "makeBase" kann eine Basisplatte erzeugt werden und damit ein komplettes Namensschild mit wenig Aufwand für den Bediener.
 - inspiriert durch https://www.youtube.com/watch?v=jdfLeTEE4P8
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve.png">
 
