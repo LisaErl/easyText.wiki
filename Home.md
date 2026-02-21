@@ -34,7 +34,7 @@ Bei beiden Varianten können Text und Schriftart im [Task Panel](https://github.
 
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etTextOnPathIcon.svg"> easyTextAlongPath
 [easyTextAlongPath](https://github.com/LisaErl/easyText/wiki/easyTextAlongPath#easytextalongpath---dokumentation-für-anwender) besteht aus zwei Elementen: die Buchstaben eines easyTextGlyph laufen an einem FreeCAD-Wire entlang, in etwa so wie die Text-Along-Pfad Funktion von Inkscape. 
-<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath.png">
+
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath_Detail.png">
 
 ### Features für Text-Objekte
