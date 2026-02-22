@@ -40,7 +40,7 @@ Bei beiden Varianten können Text und Schriftart im [Task Panel](https://github.
 ### Features für Text-Objekte
 
 #### <img src="https://github.com/LisaErl/easyText/blob/main/Icons/etTextRevolveIcon.svg"> easyTextRevolve
-- erstellt ein Revolve aus einem easyTextGlyph. Mit der Option "makeBase" kann eine Basisplatte erzeugt werden und damit ein komplettes Namensschild mit wenig Aufwand für den Bediener.
+[easyTextRevolve](https://github.com/LisaErl/easyText/wiki/easyTextRevolve#easytextrevolve---dokumentation-für-anwender) erstellt ein Revolve aus einem easyTextGlyph. 
 - inspiriert durch https://www.youtube.com/watch?v=jdfLeTEE4P8
 <img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve.png">
 
