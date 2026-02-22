@@ -2,6 +2,61 @@
 # easyTextRevolve - Documentation for users
 Deutsche Version [below](#german)
 
+# Description
+
+creates a Revolve from an easyTextGlyph object.
+<br/>
+<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve.png"> 
+
+## Requirements
+
+An easyTextGlyph object with a text shape ‘Faces’ must exist for an easyTextRevolve object.
+
+If an easyTextGlyph object is already selected when the easyTextRevolve function is called, it is used, otherwise this object can be selected in the Task Panel. Under TextObject, all easyTextGlyph objects are offered for selection in the Task Panel.
+
+## Text Object
+
+### Degree
+The degree for the revolution. For an object that is to be printed with a 3D printer, a degree of approximately 50° has proven to be a good choice. If the degree is too low, it is difficult to read the text from the front. If the degree is too high, overhangs can occur that cannot be printed without support structures
+
+### Sunken
+Under Sunken, a desired lowering of the text into the base can be specified. This avoids a gap between the base and the text. The smallest possible value should be selected, as otherwise the appearance of the text will be changed.
+
+## Base
+
+### makeBase
+If activated, a baseplate is created for the text
+
+### BaseHeight
+The height of the baseplate in millimeters.
+
+### Base Add X
+The value by which the baseplate is longer in the X direction than the text object. Half of this value is therefore added to each side.
+
+### Base Add Y
+The value by which the baseplate is longer in the Y direction than the text object. Half of this value is therefore added to each side.
+
+### Base Corner Fillet Radius
+The radius of the rounded corners. A good value is the height of the base plate.
+
+### Base Top Fillet Radius
+The radius of the rounding of the top side. A good value is 20% of the base corner fillet radius.
+
+## Notifications
+
+There are combinations of text, font and formatting that cannot be revolved for technical reasons. In this case, changing the combination, for example changing the font, can help.
+
+## Task Panel
+<br/>
+<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve_TaskPanel.png">  
+
+## Example
+<br/>
+<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve.gif"> 
+
 <a name="German"></a>
 # easyTextRevolve - Dokumentation für Anwender
 English version [above](#english)
