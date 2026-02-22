@@ -2,6 +2,88 @@
 # easyText - Formatting dialog
 German version [below](#german)
 
+The easyText formatting dialog is called for formatting the font and/or inserting Unicode symbols into the text.
+
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/dlgFormat.png">
+
+## Text
+
+The text can be changed at any time in the dialog and the changed text is taken over into the easyText object
+
+## Font Family
+
+The font can be selected both via keyboard input and by selecting it from the list of installed fonts. 
+
+## Formatting
+
+### Short Format
+
+For quick formatting, buttons for the following formatting are available under ‘Short Format’ for easyTextString objects
+- [Icon F_Bold.svg] Bold
+- [Icon F_Italic.svg] Italic
+- [Icon F_Underline.svg] Underline
+- [Icon F_StrikeOut.svg] StrikeOut
+- [Icon F_Overline.svg] Overline
+
+For easyTextGlyph objects, only Bold and Italic are available as ‘Short Formats’ due to the character-based processing.
+
+If the respective formatting is active for the easyText object, the icon is blue; if the formatting is inactive, it is light gray.
+
+### Extended formatting
+
+Further formatting options for the text can be found here. The area for further formatting can be shown or hidden using the arrows at the top left
+next to the heading.
+
+#### Letter Spacing
+the space between the individual letters can be reduced (negative values) or increased (positive values)
+
+#### Word Spacing
+the distance between words can be reduced (negative values) or increased (positive values) without changing the distance between the individual letters of a word
+
+#### Weight
+the font weight of the text can be specified more precisely. While only Normal and Bold can be selected via the button, 9 different font weights can be selected here, provided the font supports them.
+Unfortunately, it is currently not possible to display only the options supported by the respective font in the list.
+
+#### Style
+the slant of a font. Here you can choose between Normal, Italic and Oblique, provided the font supports this.
+Normal - no slant
+Italic - slanted version of the font created by the designer
+Oblique - machine-generated slanted version of the straight version of the font
+
+#### Capitalization
+This is the automatic conversion of the saved text into upper and lower case for display. Only the display is changed, the saved text is retained in the spelling entered.
+Options:
+Mixed-Case - Upper and lower case as entered
+AllUpperCase - Conversion of all letters to capital letters
+AllLowerCase - Conversion of all letters to lowercase
+SmallCaps - Small letters as small caps 
+Capitalize - Capitalize the first letter of every word
+
+
+## Inserting Unicode characters
+
+To insert Unicode characters, the cursor is positioned in the text field and the character will be inserted after the current cursor position.
+
+The desired character is then inserted using one of the following options:
+
+### Insert using hex code
+The hex code is entered in the “Insert Hex” text field. After pressing the “Insert Char” button, the selected character is inserted into the text.
+
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/InsertHex.gif">
+
+### Insert via selection dialog
+The dialog for selecting Unicode characters is called from the format dialog by pressing the 'Glyph table' button. The Pointsize is the display size of the characters on the buttons. Under Selected Text, the characters selected so far in this dialog are displayed, which are transferred to the text field of the format after pressing the OK button. Several characters can be selected in succession.
+
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/InsertGlyph.gif">
+
+### Result of the two insert examples
+The Task-Panel
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanelmitUnicode.png">
+
+The easyTextGlyph-Object as Extrusion with 1mm height
+
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextStringUnicodeExtrusion.png">
+
 <a name="english"></a>
 # easyText - Formatting dialog
 German version [below](#german)
