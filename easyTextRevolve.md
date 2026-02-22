@@ -15,7 +15,7 @@ erstellt ein Revolve von einem easyTextGlyph-Objekt.
 
 ## Voraussetzungen
 
-für ein easyTextRevolve-Objekt muss ein easyTextGlyph-Objekt vorhanden sein.
+für ein easyTextRevolve-Objekt muss ein easyTextGlyph-Objekt mit einem Text Shape 'Faces' vorhanden sein.
 
 Ist ein easyTextGlyph-Objekt beim Aufruf der Funktion easyTextRevolve bereits ausgewählt, wird dieses übernommen, ansonsten kann dieses Objekt im Task Panel ausgewählt werden. Unter TextObject werden im Task Panel alle easyTextGlyph-Objekte zur Auswahl angeboten.
 
