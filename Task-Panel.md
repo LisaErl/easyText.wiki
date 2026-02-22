@@ -2,6 +2,36 @@
 # easyText - Task Panel
 German version [below](#german)
 
+The task panel appears when creating or modifying an easyTextString or easyTextGlyph.
+
+Here, the user can specify or modify the following data:
+- Text
+- Font
+- Height and/or width
+- Shape type (Wires, Faces, or Extrusion)
+
+
+If Extrusion is selected as the shape type, the extrusion height can also be specified here.
+
+The installed fonts are displayed.
+
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanel.png">  
+<br/>
+<br/>
+<br/>
+To format the font and/or insert Unicode symbols into the text, the easyText formatting dialog is accessed via the button ... next to the font selection field.
+<br/>
+<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanelAufrufFormat.png">
+<br/>
+<br/>
+<br/>
+Tip:
+The font selection combo box also responds to keyboard input and automatically completes each letter entered to match the nearest font it knows. After entering text and pressing Tab on the keyboard to move to the font selection field, you can quickly make your desired selection by typing the first few letters of the font's name.
+<br/>
+<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/TaskPanel.gif">
+
 <a name="German"></a>
 # easyText - Task Panel
 English version [above](#english)
