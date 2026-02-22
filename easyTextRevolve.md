@@ -49,24 +49,14 @@ Der Radius der Abrundung der Oberseite. Ein guter Wert sind 20% des Base Corner 
 
 ## Hinweismeldungen
 
-Bei easyTextRevolve darf kein Buchstabe des easyTextGlyph-Objekts von der Grundlinie abweichen. Ist dies doch der Fall, wird der entsprechende Buchstabe auf die Grundlinie verschoben und der User bekommt eine Hinweismeldung
+Es gibt Kombinationen von Text, Schriftart und Formatierung, bei denen aus technischen Gründen kein Revolve durchgeführt werden kann. In diesem Fall kann eine Änderung der Kombination, beispielsweise eine Änderung der Schriftart, Abhilfe schaffen.
 
 ## Task-Panel
-Task Panel bei offenem Wire
 <br/>
 <br/>
-<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath_TaskPanel_OpenWire.png">  
-<br/>
-<br/>
-<br/>
-Task Panel bei geschlossenem Wire
-<br/>
-<br/>
-<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath_TaskPanel_ClosedWire.png">  
-<br/>
-<br/>
-<br/>
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve_TaskPanel.png">  
+
 ## Beispiel
 <br/>
 <br/>
-<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextAlongPath.gif">  
+<img src="https://github.com/LisaErl/easyText/blob/main/Images/easyTextRevolve.gif">  
